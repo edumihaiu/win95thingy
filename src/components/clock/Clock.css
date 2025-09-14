@@ -1,0 +1,17 @@
+.clock {
+    background-color: --var(--win95-taskbar);
+  width: 5%;
+  height: 75%;
+  margin-right: 10px;
+
+      border-top: 2px solid #404040;   /* light highlight */
+  border-left: 2px solid #404040;
+  border-bottom: 2px solid #ffffff; /* dark shadow */
+  border-right: 2px solid #ffffff;
+
+  font-family: 'Win95Font';
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
